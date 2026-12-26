@@ -35,15 +35,12 @@ Tekan `q` untuk keluar.
    pip install -r requirements.txt
    ```
 
-3. Download file model `hand_landmarker.task` dan taruh di folder utama project.
-   Link: https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
-
-   File ini tidak ikut masuk repo karena ukurannya besar (sekitar 8 MB).
-
-4. Jalankan program.
+3. Jalankan program.
    ```bash
    python main.py
    ```
+
+File model `hand_landmarker.task` sudah ada di dalam repo, jadi tidak perlu download lagi.
 
 ## Struktur Folder
 
@@ -51,7 +48,7 @@ Tekan `q` untuk keluar.
 .
 ├── main.py                 # Program utama
 ├── requirements.txt        # Daftar library
-├── hand_landmarker.task    # Model (download sendiri, tidak masuk repo)
+├── hand_landmarker.task    # Model deteksi tangan (sekitar 8 MB)
 └── docs/
     ├── peace.jpeg          # Gambar untuk gestur peace
     └── karya.jpeg          # Gambar untuk gestur telunjuk
