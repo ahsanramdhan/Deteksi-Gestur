@@ -24,8 +24,8 @@ Tekan `q` untuk keluar.
 
 1. Clone repo ini.
    ```bash
-   git clone https://github.com/USERNAME/NAMA-REPO.git
-   cd NAMA-REPO
+   git clone https://github.com/ahsanramdhan/Deteksi-Gestur.git
+   cd Deteksi-Gestur
    ```
 
 2. Buat virtual environment dan install library.
